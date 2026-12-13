@@ -1,0 +1,29 @@
+#include<iostream>
+using namespace std;
+
+long int Factorial(int iNo)
+{
+    int iCnt = 0;
+    long int iFact = 0;
+
+    for(iCnt = 1,  iFact = 1; iCnt <= iNo; iCnt++)
+    {
+        iFact = iFact * iCnt;
+    }
+
+    return iFact;
+}
+
+int main()
+{
+    int iValue = 0;
+    long int iRet = 0;
+
+    cout<<"Enter the value: \n";
+    cin>>iValue;
+
+    iRet = Factorial(iValue);
+    cout<<"Factorial is: "<<iRet<<endl;
+
+    return EXIT_SUCCESS;
+}
