@@ -1,0 +1,41 @@
+#include<iostream>
+using namespace std;
+
+class Digit
+{
+    public:
+
+        static void displayEvenDigits(int iNo)
+        {
+            int iDigit = 0;
+
+            if(iNo < 0)
+            {
+                iNo = -iNo;
+            }
+
+            while(iNo != 0)
+            {
+                iDigit = iNo % 10;
+
+                if((iDigit % 2)== 0)
+                {
+                    cout<<iDigit<<"\t";
+                }
+
+                iNo = iNo / 10;
+            }
+        }
+};
+
+int main()
+{
+    int iValue = 0;
+
+    cout<<"Enter the number: \n";
+    cin>>iValue;
+
+    Digit::displayEvenDigits(iValue);
+
+    return EXIT_SUCCESS;
+}
